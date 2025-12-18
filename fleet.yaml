@@ -1,0 +1,12 @@
+apiVersion: fleet.cattle.io/v1alpha1
+kind: GitRepo
+metadata:
+  name: sa-namespace-teste
+  namespace: fleet-default
+spec:
+  repo: https://SEU_REPO_GIT/fleet-sa-teste.git
+  branch: main
+  paths:
+    - sa-teste
+  targets:
+    - clusterSelector: {}
